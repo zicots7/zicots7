@@ -38,8 +38,11 @@ public class TrinankurSamanta implements JavaFullStackDeveloper {
         "CI/CD via GitHub Actions",
         "React with TypeScript",
         "Redis Caching",
+        "Spring Cloud",
+        "Spring AI",
         "Spring Security",
         "REST API Design & Swagger/OpenAPI",
+        "AI: LLMs,GEN AI, RAGs, Agentic AI"
         "Dual-DB Architecture (PostgreSQL + MongoDB)"
         "Spring AI & Google Gemini Integration",
     );
@@ -68,6 +71,7 @@ public class TrinankurSamanta implements JavaFullStackDeveloper {
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot_3-6DB33F?style=flat-square&logo=spring-boot&logoColor=white)
 ![Spring Cloud](https://img.shields.io/badge/Spring_Cloud-6DB33F?style=flat-square&logo=spring&logoColor=white)
 ![Spring Data JPA](https://img.shields.io/badge/Spring_Data_JPA-6DB33F?style=flat-square&logo=spring&logoColor=white)
+![Spring AI](https://img.shields.io/badge/Spring_Data_JPA-6DB33F?style=flat-square&logo=spring&logoColor=white)
 ![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white)
 ![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
 ![OAuth2](https://img.shields.io/badge/OAuth2-EB5424?style=flat-square&logo=auth0&logoColor=white)
@@ -124,8 +128,8 @@ public class TrinankurSamanta implements JavaFullStackDeveloper {
 
 | Project | Live | Description | Tools |
 |---------|------|-------------|-------|
-| [ AI Freelancer Assistant](https://github.com/zicots7/Ai-Freelancer-Assistant-)|[None] | 3 Spring Boot microservices using Google Gemini AI · Smart Proposal Generator · Invoice Dispute Analyzer · Milestone Risk Predictor · Swagger/OpenAPI  Documentation · Docker + K8s | `Java` `Spring Boot` `Gemini AI` `Docker` `K8s` |
-| [ FCPT (Freelance Clients and Payments Tracker)](https://github.com/zicots7/FCPT)|[None] | Full Stack web app . Payments tracker . Automatic invoice generation Microservice . Projects Management . Clients Management . Milestones Management . Conversation Logs · Swagger/OpenAPI Documentation · | `Java` `Spring Boot` `REST APIs` `Microservice` `React` `TypeScript` `Docker` `K8s` `Git/Github` `Git Actions` `CI/CD pipeline` `Git Actions` `Redis` `MongoDB` `PostgreSQL` |
+| [ Resolvey](https://github.com/zicots7/Ai-Freelancer-Assistant-)|[None] | 3 Spring Boot microservices using Google Gemini AI · Smart Proposal Generator · Invoice Dispute Analyzer · Milestone Risk Predictor · Swagger/OpenAPI  Documentation · Docker + K8s | `Java` `Spring Boot` `Gemini AI` `Docker` `K8s` |
+| [ FCPT (Freelance Clients and Payments Tracker)](https://github.com/zicots7/FCPT)|[None] | Full Stack web app . Payments tracker . Automatic invoice generation Microservice . Projects Management . Clients Management . Milestones Management . LLM chatbot for solving disputes, generating proposals, dispute Analyzer, milestone risk predictor · Conversation Logs · Swagger/OpenAPI Documentation · | `Java` `Spring Boot` `REST APIs` `Microservice` `React` `TypeScript` `Docker` `K8s` `Git/Github` `Git Actions` `CI/CD pipeline` `Git Actions` `Redis` `MongoDB` `PostgreSQL` |
 > 🔗 View all projects → [github.com/zicots7](https://github.com/zicots7)
 
 ---
