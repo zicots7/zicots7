@@ -129,7 +129,7 @@ public class TrinankurSamanta implements JavaFullStackDeveloper {
 | Project | Live | Description | Tools |
 |-------------|----------|-------------|----------|
 <!--| [ Resolvey](https://github.com/zicots7/Ai-Freelancer-Assistant-)|[None] | 3 Spring Boot microservices using Google Gemini AI · Smart Proposal Generator · Invoice Dispute Analyzer · Milestone Risk Predictor · Swagger/OpenAPI  Documentation · Docker + K8s | `Java` `Spring Boot` `Gemini AI` `Docker` `K8s` |-->
-| [ FCPT (Freelance Clients and Payments Tracker)](https://github.com/zicots7/FCPT)|[None]|Full Stack web app - Payments tracker - Automatic invoice generation Microservice - Projects Management - Clients Management - Milestones Management - LLM chatbot for solving disputes, generating proposals, dispute Analyzer, milestone risk predictor - Conversation Logs - Swagger/OpenAPI Documentation - | `Java` `Spring Boot` `REST APIs` `Microservice` `React` `TypeScript` `Docker` `K8s` `Git/Github` `Git Actions` `CI/CD pipeline` `Git Actions` `Redis` `MongoDB` `PostgreSQL` |
+| [ FCPT (Freelance Clients and Payments Tracker)](https://github.com/zicots7/FCPT)|[None]|Full Stack web app - Payments tracker - Automatic invoice generation Microservice - Projects Management - Clients Management - Milestones Management - LLM chatbot - Swagger/OpenAPI Documentation - | `Java` `Spring Boot` `REST APIs` `Microservice` `React` `TypeScript` `Docker` `K8s` `Git/Github` `Git Actions` `CI/CD pipeline` `Git Actions` `Redis` `MongoDB` `PostgreSQL` |
 > 🔗 View all projects → [github.com/zicots7](https://github.com/zicots7)
 
 ---
